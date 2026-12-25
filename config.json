@@ -1,0 +1,18 @@
+{
+  "vid": "3553",
+  "pid": "b001",
+  "switches": {
+    "switch1": {
+      "key": "KP_Multiply",
+      "modifiers": []
+    },
+    "switch2": {
+      "key": "KP_Multiply",
+      "modifiers": []
+    },
+    "switch3": {
+      "key": "KP_Multiply",
+      "modifiers": []
+    }
+  }
+}
